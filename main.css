@@ -1,0 +1,82 @@
+body{
+    font-family: monospace;
+}
+ul{
+    font-family: helvetica; 
+}
+li{
+    list-style: circle;
+}
+.lista{
+    list-style: square;
+}
+#msg{
+   font-family: monospace;
+}
+.light-theme{
+    color: #000000;
+    background: #00FF00;
+}
+:root{
+    --green: #00FF00;
+    --white: #FFFFFF;
+    --black: #000000;
+}
+.light-theme{
+    --bg: var(--green);
+    --frontColor: var(--green);
+}
+.dark-theme{
+    --bg: var(--black);
+    --fontColor: var(--green);
+}
+body{
+    background: var(--bg);
+    color: var(--fontColor);
+    font-family: helvetica;
+}
+li {
+    list-style: circle;
+}
+.list{
+    list-style: square;
+} 
+.light-theme{
+    background: var(--green);
+    color: var(--black);
+}
+.dark-theme{
+    background: var(--black);
+    color: var(--green);
+}
+.bnt{
+    color: var(--bntFontColor);
+    background: var(--bntBg);
+}
+.bnt{
+    position: absolute;
+    top: 75px;
+    left: 350px;
+    height: 74px;
+    width: 74px;
+    border-radius: 50%;
+    border: none;
+    color: var(--bntFontColor);
+    background: var(--bntBg);
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.25);
+}
+.light-theme{
+    --bg: var(--green);
+    --fontColor: var(--green);
+    --bntBg: var(--white);
+    --bntFontColor: var(--black);
+}
+.container{
+padding: 24px 16px;
+}
+.topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 420px;
+}
